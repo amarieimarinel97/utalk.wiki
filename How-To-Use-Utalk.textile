@@ -1,11 +1,14 @@
 Utalk is a social network. Therefore it has multiple tools to help the user to display his thoughts with the others.
 In order to familiarize with this website functionalities next tips will come in handy:
 # Login Page: It is the first sight of the user with Utalk. Here he is able to register (if he has not already done it) or otherwise login if he already registered.
-!https://github.com/MarianDenis/MyOwnLibrary/blob/Img/poza1.JPG(Login Page)!
+!https://github.com/MarianDenis/MyOwnLibrary/blob/Img/images2/poza1.JPG!
 # Home Page: Here are displayed information about the user (on the left of page), posts (on the middle), and user friends (on the right).
+!https://github.com/MarianDenis/MyOwnLibrary/blob/Img/images2/poza3.png!
 # Profile Page: Here user can view information about his profile .
 # Posts Page: The user click Posts from Home Page. Here he can insert in the box anything he wish to say in order to reach other users.
+!https://github.com/MarianDenis/MyOwnLibrary/blob/Img/images2/poza4.png!
 # Friends Page: The user click Friends from Home Page. Here he can view his friends.
+!https://github.com/MarianDenis/MyOwnLibrary/blob/Img/images2/poza2.png!
 # Upload Profile Photo: User click on his current profile photo. He will be redirected to his computer local storage from where he may pick a new photo to replace the old one.
 # Site Map: User can look at the overview of the site.
 # Contact: Useful Information about the developers.
